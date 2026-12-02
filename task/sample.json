@@ -1,0 +1,43 @@
+{
+  "stops": [
+    "A",
+    "B",
+    "C"
+  ],
+  "capacity": [
+    3,
+    2
+  ],
+  "requests": [
+    {
+      "id": "p1",
+      "from": "A",
+      "to": "C",
+      "people": 2
+    },
+    {
+      "id": "p2",
+      "from": "B",
+      "to": "C",
+      "people": 1
+    }
+  ],
+  "revision": {
+    "transfer": {
+      "fromTrip": "early",
+      "toTrip": "late",
+      "group": [
+        "p1",
+        "p2"
+      ],
+      "atStop": "B"
+    },
+    "vehicleChange": {
+      "trip": "late",
+      "capacity": [
+        3,
+        2
+      ]
+    }
+  }
+}
